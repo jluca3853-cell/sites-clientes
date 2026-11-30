@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bella | Lanchonete & Pizzaria</title>
+<style>
+:root{--red:#bd2925;--orange:#f49a32;--cream:#fff8ef;--ink:#261b17}*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}
+header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;background:#fff;position:sticky;top:0}
+.logo{font-size:25px;font-weight:900;color:var(--red)}nav a{margin-left:18px;color:#332;text-decoration:none;font-weight:bold}
+.hero{max-width:1100px;margin:35px auto;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+h1{font-size:clamp(40px,6vw,70px);line-height:.98;margin:15px 0}h1 span{color:var(--red)}p{line-height:1.6;color:#71645d}
+.hero img{width:100%;height:390px;object-fit:cover;border-radius:25px}.btn{display:inline-block;padding:14px 19px;border-radius:12px;text-decoration:none;font-weight:bold;margin:8px 8px 0 0}
+.primary{background:var(--red);color:white}.secondary{background:white;border:1px solid #ead9ca;color:#332}
+section{max-width:1100px;margin:65px auto;padding:0 20px}.heading{text-align:center;margin-bottom:25px}.heading h2{font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:18px;overflow:hidden;border:1px solid #f0e1d3}
+.card img{width:100%;height:190px;object-fit:cover}.card div{padding:17px}.card h3{margin:0 0 8px}.tag{font-size:12px;color:var(--red);font-weight:bold}
+.callout{background:#2b1d18;color:white;padding:30px;border-radius:22px;display:flex;justify-content:space-between;align-items:center;gap:20px}.callout p{color:#eee}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.box{background:white;border:1px solid #eee0d3;border-radius:18px;padding:22px}
+.note{font-size:12px;color:#8a7a70}footer{text-align:center;padding:28px;border-top:1px solid #eee0d3;color:#82766f;font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{height:260px}.grid,.contact{grid-template-columns:1fr}.callout{display:block}nav a{margin-left:8px;font-size:13px}}
+</style></head><body>
+<header><div class="logo">BELLA.</div><nav><a href="#cardapio">Cardápio</a><a href="#contato">Contato</a></nav></header>
+<main><div class="hero"><div><b style="color:#a54a19">LANCHONETE • RESTAURANTE • PIZZARIA</b>
+<h1>Seu momento gostoso começa <span>aqui.</span></h1><p>Uma pausa para matar a fome, reunir a galera e aproveitar aquele lanche especial. Conheça a Bella!</p>
+<a class="btn primary" href="https://wa.me/5511988622608?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Bella." target="_blank" rel="noopener">Falar pelo WhatsApp</a><a class="btn secondary" href="#cardapio">Ver opções</a>
+<p class="note">Demonstração ilustrativa. Produtos, preços, horários e atendimento precisam ser confirmados.</p></div>
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=85" alt="Pizza ilustrativa"></div>
+<section id="cardapio"><div class="heading"><h2>Um cardápio de dar água na boca</h2><p>Algumas ideias para apresentar os produtos da Bella.</p></div>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Hambúrguer"><div><h3>Hambúrgueres</h3><p>Combinações caprichadas para matar a fome.</p><span class="tag">ITEM ILUSTRATIVO</span></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=85" alt="Pizza"><div><h3>Pizzas</h3><p>Uma opção para compartilhar com quem você gosta.</p><span class="tag">ITEM ILUSTRATIVO</span></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85" alt="Batata frita"><div><h3>Porções e acompanhamentos</h3><p>Para completar seu pedido com muito sabor.</p><span class="tag">ITEM ILUSTRATIVO</span></div></article>
+</div></section>
+<section><div class="callout"><div><h2>Bateu a fome?</h2><p>Entre em contato e consulte as opções disponíveis diretamente com a equipe.</p></div><a class="btn primary" href="https://wa.me/5511988622608" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<section id="contato"><div class="heading"><h2>Encontre a Bella</h2><p>Informações públicas encontradas em diretório empresarial.</p></div>
+<div class="contact"><div class="box"><h3>📍 Endereço</h3><p>Praça Pádua Dias, 9<br>Tatuapé — São Paulo/SP<br>CEP 03067-050</p><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Praca+Padua+Dias+9+Tatuape+Sao+Paulo" target="_blank" rel="noopener">Ver no mapa</a></div>
+<div class="box"><h3>💬 WhatsApp</h3><p>(11) 98862-2608</p><a class="btn primary" href="https://wa.me/5511988622608" target="_blank" rel="noopener">Abrir WhatsApp</a></div></div></section></main>
+<footer>© Bella Lanchonete & Pizzaria — Demonstração de site não oficial.<br>Fotos e itens do cardápio são ilustrativos e devem ser confirmados pelo estabelecimento.</footer>
+</body></html>
