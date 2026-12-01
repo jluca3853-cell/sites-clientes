@@ -101,7 +101,7 @@ app.post("/api/logout", (req, res) => {
   });
 });
 
-app.get("/dashboard", (req, res) => res.sendFile(path.join(__dirname, "dashboard.html")));
+app.get("/dashboard", requireAuth, (req, res) => res.sendFile(path.join(__dirname, "dashboard.html")));
 app.get("/login", (req, res) => res.sendFile(path.join(__dirname, "auth.html")));
 app.get("/register", (req, res) => res.sendFile(path.join(__dirname, "auth.html")));
 
