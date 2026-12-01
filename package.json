@@ -1,0 +1,12 @@
+{
+  "name": "bit-store",
+  "version": "1.0.0",
+  "description": "Plataforma SaaS BIT STORE",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
